@@ -1,0 +1,21 @@
+name: Importar arquivos do ZIP
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/importar-zip.yml
+permissions:
+  contents: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair arquivos verificados
+        run: |
+          unzip -o ChatGPT-Xbox360-Connected-Project.zip -x '.github/*'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f -- README.md .gitignore docs console server
+          git commit -m 'Importar arquivos originais do projeto'
+          git push
