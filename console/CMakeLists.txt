@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.25)
+project(chat_gpt_xbox C)
+add_executable(chat_gpt src/main.c)
+set_target_properties(chat_gpt PROPERTIES C_STANDARD 17)
+xsdk_add_xex(chat_gpt)
