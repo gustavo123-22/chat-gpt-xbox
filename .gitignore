@@ -1,1 +1,10 @@
-.env\n.venv/\n__pycache__/\n*.pyc\n*.db\nbuild/\n*.xex\n
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+build/
+deps/
+chatgpt.conf
+*.xex
+!deploy/chat_gpt.xex

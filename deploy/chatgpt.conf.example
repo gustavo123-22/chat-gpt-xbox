@@ -1,0 +1,5 @@
+# Copie para game:/chatgpt.conf e substitua os dois valores abaixo.
+# Use uma URL HTTPS com certificado confiável e o mesmo APP_TOKEN configurado no servidor.
+backend_url=https://seu-backend.example
+app_token=SUBSTITUA_PELO_APP_TOKEN_DO_SERVIDOR
+ca_file=game:/cacert.pem
